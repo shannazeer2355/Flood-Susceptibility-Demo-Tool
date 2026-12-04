@@ -14,7 +14,7 @@ Process (AHP)** and combined in a weighted overlay. No API keys are needed and n
 stored in the repository. It runs as a command-line tool or as a
 [Streamlit web app](https://floodsusceptibility-by-shan.streamlit.app).
 
-Developed during a GIS internship at Avakara GeoScience Research Technologies (AGSRT),
+Developed during a GIS internship at Avakaza GeoScience Research Technologies (AGSRT),
 Thiruvananthapuram, for flood susceptibility assessment in Kerala.
 
 ![Example output for Thiruvananthapuram district](docs/example_trivandrum.png)
